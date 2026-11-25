@@ -1856,3 +1856,18 @@ footer{view-transition-name:mt-foot}
 .btn-accent{color:#fff}
 .nav .nav-links a.btn-accent{color:#fff}
 .btn-accent[data-accent-d],.cta-d .btn-accent{color:#fff}
+
+/* === akumulatory 25.11.2026: zdjęcie główne = stos akumulatorów (jasne obudowy, czerwone etykiety) ===
+   Na telefonie napis stoi wprost na etykietach, więc góra zasłony jest tu o stopień mocniejsza
+   niż w silniku (.28/.6/.86). Dalej daleko od pełnego przyciemnienia - kadr ma być widoczny. */
+@media(max-width:820px){
+  .hero-fach::after{background:linear-gradient(178deg,rgba(14,17,21,.5) 0%,rgba(14,17,21,.7) 50%,rgba(14,17,21,.88) 100%)}
+  /* mały napis nad nagłówkiem: na telefonie stoi na czerwonej etykiecie, więc jaśniejszy odcień akcentu
+     (pomiar bramek: 3.29:1 przy 62 % akcentu, potrzeba 3.6) */
+  .hero-fach{--accent-lit:color-mix(in srgb,var(--accent) 30%,#fff)}
+}
+/* Kafle galerii na stronie głównej to niski pas (200 px): kadr ustawiony tak, żeby było widać
+   szyld sklepu i akumulatory, a nie sam środek zdjęcia. Dotyczy tylko siatki .gallery. */
+.gallery .tile img[src$="g1.jpg"]{object-position:50% 14%}
+.gallery .tile img[src$="g5.jpg"]{object-position:50% 80%}
+.gallery .tile img[src$="g6.jpg"]{object-position:50% 30%}
