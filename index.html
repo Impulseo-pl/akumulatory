@@ -20,8 +20,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "AKUMULATORY", "url": "https://impulseo-pl.github.io/akumulatory/", "telephone": "+48792158213", "image": "https://impulseo-pl.github.io/akumulatory/img/og.jpg", "areaServed": "Radom", "sameAs": ["https://maps.google.com/?cid=9843290616295251528", "https://www.tiktok.com/@akumulatorywarszawska212"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=32dc5fb9">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261209">
+<link rel="stylesheet" href="assets/model.css?v=20261209">
 </head>
 <body>
 
@@ -40,116 +41,227 @@
 </header>
 
 <main>
-<section class="hero-fach">
-  <img class="hf-photo" src="img/hero.jpg" fetchpriority="high" alt="AKUMULATORY" width="1920" height="1201">
-  <div class="hf-panel">
-    <div class="hf-inner">
-      <span class="hf-kicker">Sklep z akumulatorami · Radom</span>
-      <h1 class="hf-title">Akumulator od ręki, <em>do każdego pojazdu</em></h1>
-      <p class="hf-lead">Sklep z akumulatorami przy Warszawskiej 212 w Radomiu. Sprawdzimy stary akumulator, dobierzemy nowy i wymienimy go na miejscu. Otwarte codziennie od 6:00.</p>
-      <a class="hf-phone" href="tel:+48792158213"><span class="hf-phone-lab">Zadzwoń teraz</span><span class="hf-phone-num"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> +48 792 158 213</span></a>
-      <div class="hf-actions">
-        <a href="kontakt.html" class="btn btn-accent">Zadzwoń i zamów <span class="arr">→</span></a>
-        <a href="tel:+48792158213" class="btn btn-ghost hf-ghost">Zadzwoń +48 792 158 213</a>
+<section class="ak-intro">
+  <img class="ak-intro-img" src="img/hero.jpg" fetchpriority="high" alt="Akumulatory na półkach sklepu przy Warszawskiej 212 w Radomiu" width="1920" height="1201">
+  <div class="wrap ak-intro-in">
+    <h1 class="ak-intro-name">Akumulatory od ręki</h1>
+    <div class="ak-intro-meta">
+      <span class="ak-tag">Sklep z&nbsp;akumulatorami</span>
+      <span class="ak-intro-loc">Radom, Warszawska 212</span>
+    </div>
+    <div class="ak-intro-actions">
+      <a class="btn btn-light" href="tel:+48792158213">Zadzwoń +48 792 158 213</a>
+      <a class="btn btn-ghost btn-on-dark" href="oferta.html">Zobacz ofertę</a>
+    </div>
+    <p class="ak-intro-note">Ocena 5,0 w&nbsp;Google · 60 opinii · otwarte codziennie od 6:00</p>
+  </div>
+</section>
+<section class="strip" aria-label="W skrócie">
+  <div class="wrap">
+    <div class="item"><div class="k">Od ręki</div><div class="v">większość rozmiarów na półce</div></div>
+    <div class="item"><div class="k">Sprawdzenie</div><div class="v">mierzymy stary akumulator</div></div>
+    <div class="item"><div class="k">Wymiana</div><div class="v">zakładamy na miejscu</div></div>
+    <div class="item"><div class="k">Dowóz</div><div class="v">dowozimy towar</div></div>
+    <div class="item"><div class="k">7 dni</div><div class="v">otwarte codziennie od 6:00</div></div>
+  </div>
+</section>
+<section class="ak-sec ak-high">
+  <div class="wrap ak-high-grid">
+    <div class="reveal">
+      <dl class="ak-nums">
+        <div><dt>Ocena w&nbsp;Google</dt><dd>5,0</dd></div>
+        <div><dt>Opinii klientów</dt><dd>60</dd></div>
+        <div><dt>Otwieramy codziennie o</dt><dd>6:00</dd></div>
+      </dl>
+      <p class="ak-high-more"><a class="ak-link" href="https://maps.google.com/?cid=9843290616295251528" target="_blank" rel="noopener">Zobacz opinie w&nbsp;Google</a></p>
+    </div>
+    <figure class="ak-fig ak-high-img reveal"><img src="img/g2.jpg" alt="Regały z akumulatorami w sklepie" width="1600" height="1200" decoding="async"></figure>
+  </div>
+</section>
+<section class="ak-sec ak-select" id="rodzaje">
+  <div class="wrap">
+    <div class="ak-select-top">
+      <h2 class="ak-h2 reveal">Do czego szukasz akumulatora?</h2>
+      <div class="ak-seg reveal" role="tablist" aria-label="Wybierz rodzaj pojazdu" data-ak-seg>
+        <button type="button" role="tab" aria-selected="true">Osobowe</button>
+        <button type="button" role="tab" aria-selected="false">Ciężarowe</button>
+        <button type="button" role="tab" aria-selected="false">Rolnicze</button>
+        <button type="button" role="tab" aria-selected="false">Trakcyjne</button>
       </div>
-      <div class="hf-trust"><svg class="ico-star" width="14" height="14" viewBox="0 0 24 24" style="vertical-align:-2px" aria-hidden="true"><path d="M12 2.8l2.85 5.8 6.4.93-4.63 4.5 1.1 6.37L12 17.4l-5.72 3 1.1-6.37-4.63-4.5 6.4-.93L12 2.8Z" fill="currentColor"/></svg> Ocena 5,0 w Google · 60 opinii</div>
+      <p class="ak-count reveal"><b>4</b> rodzaje akumulatorów w&nbsp;sklepie</p>
+    </div>
+    <div class="ak-models" data-ak-models>
+      <article class="ak-model is-on reveal">
+        <h3>Osobowe</h3>
+        <p class="ak-model-lead">Akumulatory w&nbsp;różnych pojemnościach i&nbsp;od kilku producentów.</p>
+        <dl class="ak-spec">
+          <div><dt>Pojazdy</dt><dd>Auta osobowe</dd></div>
+          <div><dt>Dostępność</dt><dd>Większość rozmiarów na miejscu</dd></div>
+          <div><dt>Wymiana</dt><dd>Od razu, przed sklepem</dd></div>
+        </dl>
+      </article>
+      <article class="ak-model reveal">
+        <h3>Ciężarowe</h3>
+        <p class="ak-model-lead">Duże akumulatory do aut ciężarowych i&nbsp;dostawczych.</p>
+        <dl class="ak-spec">
+          <div><dt>Pojazdy</dt><dd>Ciężarowe i&nbsp;dostawcze</dd></div>
+          <div><dt>Dostępność</dt><dd>Sprawdzimy przez telefon</dd></div>
+          <div><dt>Cena</dt><dd>Podajemy przez telefon</dd></div>
+        </dl>
+      </article>
+      <article class="ak-model reveal">
+        <h3>Rolnicze</h3>
+        <p class="ak-model-lead">Akumulatory do ciągników i&nbsp;maszyn rolniczych.</p>
+        <dl class="ak-spec">
+          <div><dt>Pojazdy</dt><dd>Ciągniki i&nbsp;maszyny rolnicze</dd></div>
+          <div><dt>Dostępność</dt><dd>Sprawdzimy przez telefon</dd></div>
+          <div><dt>Cena</dt><dd>Podajemy przez telefon</dd></div>
+        </dl>
+      </article>
+      <article class="ak-model reveal">
+        <h3>Trakcyjne</h3>
+        <p class="ak-model-lead">Akumulatory do wózków i&nbsp;innych pojazdów elektrycznych.</p>
+        <dl class="ak-spec">
+          <div><dt>Pojazdy</dt><dd>Wózki i&nbsp;pojazdy elektryczne</dd></div>
+          <div><dt>Dostępność</dt><dd>Sprawdzimy przez telefon</dd></div>
+          <div><dt>Cena</dt><dd>Podajemy przez telefon</dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="ak-select-cta reveal">
+      <a class="btn btn-accent" href="tel:+48792158213">Zapytaj o&nbsp;cenę</a>
+      <a class="ak-link" href="oferta.html">Zobacz całą ofertę</a>
     </div>
   </div>
 </section>
-<section class="objawy">
+<section class="ak-sec ak-grey">
   <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Na półkach</span>
-      <h2>Jakie akumulatory mamy</h2>
-      <p>Akumulatory do aut, ciężarówek, ciągników i wózków. Większość od ręki.</p>
+    <div class="ak-mosaic-head">
+      <h2 class="ak-h2 reveal">Sklep przy Warszawskiej 212</h2>
+      <p class="ak-lead reveal">Szukaj pawilonu z&nbsp;czerwonym szyldem AKUMULATORY. W&nbsp;środku stoją regały z&nbsp;towarem, a&nbsp;przed wejściem jest miejsce, żeby podjechać autem.</p>
     </div>
-    <div class="obj-grid">
-      <a class="obj-tile reveal" href="kontakt.html"><span class="ot-row"><span class="ot-name">Osobowe</span><span class="ot-arr" aria-hidden="true">→</span></span></a>
-      <a class="obj-tile reveal" href="kontakt.html"><span class="ot-row"><span class="ot-name">Ciężarowe</span><span class="ot-arr" aria-hidden="true">→</span></span></a>
-      <a class="obj-tile reveal" href="kontakt.html"><span class="ot-row"><span class="ot-name">Rolnicze</span><span class="ot-arr" aria-hidden="true">→</span></span></a>
-      <a class="obj-tile reveal" href="kontakt.html"><span class="ot-row"><span class="ot-name">Trakcyjne</span><span class="ot-arr" aria-hidden="true">→</span></span></a>
-      <a class="obj-tile reveal" href="kontakt.html"><span class="ot-row"><span class="ot-name">Sprawdzenie</span><span class="ot-arr" aria-hidden="true">→</span></span></a>
-      <a class="obj-tile reveal" href="kontakt.html"><span class="ot-row"><span class="ot-name">Wymiana</span><span class="ot-arr" aria-hidden="true">→</span></span></a>
+    <div class="ak-mosaic">
+      <figure class="ak-fig reveal"><img src="img/g1.jpg" alt="Sklep z akumulatorami przy Warszawskiej 212 w Radomiu" loading="lazy" width="1970" height="1450" decoding="async"></figure>
+      <figure class="ak-fig reveal"><img src="img/about.jpg" alt="Wejście do sklepu z akumulatorami" loading="lazy" width="1300" height="1780" decoding="async"></figure>
     </div>
   </div>
 </section>
-<section class="opinie-mini" aria-label="Opinie klientów">
-  <div class="wrap">
-    <div class="om-row">
-      <div class="om-item reveal"><blockquote>„Pan sprawdził akumulator, napięcie oraz podłączył samochód pod komputer i dokładnie wyjaśnił, gdzie może le…”</blockquote><span class="om-autor">Paweł D</span></div>
-      <div class="om-item reveal"><blockquote>„Bardzo polecam sklep, nie znając się na akumulatorze panowie przesympatyczni doradzili i wymienili mi na mi…”</blockquote><span class="om-autor">Justyna Makosa</span></div>
-      <div class="om-item reveal"><blockquote>„Bardzo miła i profesjonalna obsługa, fachowe doradztwo oraz duży wybór akumulatorów w naprawdę niskich cenach.”</blockquote><span class="om-autor">j4n3qq</span></div>
-    </div>
-  </div>
-</section>
-<section class="gateways-band">
-  <div class="wrap">
-    <div class="gateways">
-      <a href="oferta.html" class="gateway reveal"><img src="img/g7.jpg" alt="Sprawdzenie akumulatora" loading="lazy" width="1600" height="1066" decoding="async"><span class="g-ttl">Sprawdzenie akumulatora</span></a>
-      <a href="oferta.html" class="gateway reveal"><img src="img/g8.jpg" alt="Akumulatory do aut osobowych" loading="lazy" width="1600" height="1066" decoding="async"><span class="g-ttl">Akumulatory do aut osobowych</span></a>
-      <a href="oferta.html" class="gateway reveal"><img src="img/g14.jpg" alt="Wymiana na miejscu" loading="lazy" width="1500" height="2000" decoding="async"><span class="g-ttl">Wymiana na miejscu</span></a>
-    </div>
-  </div>
-</section>
-<section class="proces proces-os fachowcy">
-  <div class="wrap proc-grid">
-    <div class="proc-side">
-      <div class="head reveal">
-        <span class="eyebrow">Jak pracujemy</span>
-        <h2>Wiesz, na czym stoisz - na każdym etapie</h2>
-        <p>Od telefonu do nowego akumulatora w aucie - krok po kroku.</p>
-      </div>
-      <div class="proc-count" aria-hidden="true"><span class="pc-cur">01</span><span class="pc-all">/ 04</span></div>
-      <div class="proc-bar" aria-hidden="true"><i></i></div>
-      <p class="proc-now" aria-hidden="true">Telefon albo wizyta</p>
-    </div>
-    <ol class="proces-line">
-      <li class="reveal"><span class="pno">01</span><h3>Telefon albo wizyta</h3><p>Dzwonisz albo podjeżdżasz na Warszawską 212. Mówisz, jakie masz auto albo maszynę.</p></li>
-      <li class="reveal"><span class="pno">02</span><h3>Sprawdzenie</h3><p>Mierzymy stary akumulator. Jeśli jeszcze da radę, mówimy to wprost.</p></li>
-      <li class="reveal"><span class="pno">03</span><h3>Dobór</h3><p>Pokazujemy akumulator, który pasuje do auta, i podajemy cenę.</p></li>
-      <li class="reveal"><span class="pno">04</span><h3>Wymiana</h3><p>Zakładamy nowy akumulator na miejscu i sprawdzamy, czy auto pali.</p></li>
-    </ol>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Galeria</span>
-      <h2>Ze sklepu</h2>
-      <p>Nasz sklep przy Warszawskiej 212 i akumulatory, które stoją na półkach.</p>
-    </div>
-    <div class="gallery">
-      <div class="tile t-two3 reveal"><img src="img/g3.jpg" alt="Półki z akumulatorami" loading="lazy" width="1478" height="1088" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g1.jpg" alt="Sklep przy Warszawskiej 212" loading="lazy" width="1970" height="1450" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g5.jpg" alt="Wymiana przed sklepem" loading="lazy" width="945" height="703" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g2.jpg" alt="Akumulatory na półkach" loading="lazy" width="1600" height="1200" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g6.jpg" alt="Wejście do sklepu" loading="lazy" width="945" height="965" decoding="async"></div>
-    </div>
-    <div style="margin-top:var(--space-7)" class="reveal"><a href="realizacje.html" class="btn btn-accent">Pełna galeria <span class="arr">→</span></a></div>
-  </div>
-</section>
-<section class="fach-uslugi">
-  <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Asortyment</span>
-      <h2>Akumulatory do aut, ciężarówek i maszyn</h2>
-      <p>Po te akumulatory klienci przyjeżdżają najczęściej. Cenę podamy przez telefon.</p>
-    </div>
-    <ul class="fu-list">
-      <li class="fu-row reveal"><div class="fu-name">Akumulatory do aut osobowych</div><div class="fu-desc">Akumulatory w różnych pojemnościach i od kilku producentów. Większość rozmiarów mamy na miejscu.</div><a class="fu-cta" href="kontakt.html">Zapytaj <span class="arr">→</span></a></li>
-      <li class="fu-row reveal"><div class="fu-name">Akumulatory do ciężarówek</div><div class="fu-desc">Duże akumulatory do aut ciężarowych i dostawczych.</div><a class="fu-cta" href="kontakt.html">Zapytaj <span class="arr">→</span></a></li>
-      <li class="fu-row reveal"><div class="fu-name">Akumulatory rolnicze</div><div class="fu-desc">Do ciągników i maszyn rolniczych.</div><a class="fu-cta" href="kontakt.html">Zapytaj <span class="arr">→</span></a></li>
-      <li class="fu-row reveal"><div class="fu-name">Akumulatory trakcyjne</div><div class="fu-desc">Do wózków i innych pojazdów elektrycznych.</div><a class="fu-cta" href="kontakt.html">Zapytaj <span class="arr">→</span></a></li>
-      <li class="fu-row reveal"><div class="fu-name">Sprawdzenie akumulatora</div><div class="fu-desc">Mierzymy napięcie i stan akumulatora. Powiemy wprost, czy trzeba go wymieniać.</div><a class="fu-cta" href="kontakt.html">Zapytaj <span class="arr">→</span></a></li>
-      <li class="fu-row reveal"><div class="fu-name">Wymiana na miejscu</div><div class="fu-desc">Kupujesz akumulator, a my od razu zakładamy go do auta.</div><a class="fu-cta" href="kontakt.html">Zapytaj <span class="arr">→</span></a></li>
-    </ul>
-    <div style="margin-top:var(--space-7)" class="reveal"><a href="oferta.html" class="btn btn-ghost">Pełna oferta <span class="arr">→</span></a></div>
-  </div>
-</section>
-<section class="stopklatka" aria-hidden="true">
+<section class="stopklatka">
   <div class="stk-bg" style="background-image:url(img/g10.jpg)"></div>
+  <div class="ak-still-shade" aria-hidden="true"></div>
+  <div class="wrap ak-still-in">
+    <div class="ak-info-in reveal">
+      <h2 class="ak-h2">Otwarte codziennie od 6:00</h2>
+      <p>Od poniedziałku do soboty 6:00-23:00, w&nbsp;niedzielę 6:00-17:00. Gdy auto nie odpala rano albo późnym wieczorem, podjedź na Warszawską 212.</p>
+      <div class="ak-info-actions">
+        <a class="btn btn-light" href="https://maps.google.com/?cid=9843290616295251528" target="_blank" rel="noopener">Jak dojechać</a>
+        <a class="btn btn-ghost btn-on-dark" href="tel:+48792158213">+48 792 158 213</a>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="opinie">
+<section class="ak-sec" data-ak-slider>
+  <div class="wrap">
+    <div class="ak-slider-top">
+      <h2 class="ak-h2 reveal">Co załatwisz na miejscu</h2>
+      <div class="ak-arrows" aria-label="Przewijanie kart">
+        <button type="button" data-ak-prev aria-label="Poprzednia karta"></button>
+        <button type="button" data-ak-next aria-label="Następna karta"></button>
+      </div>
+    </div>
+    <div class="ak-rail" data-ak-rail>
+      <article class="ak-feat reveal">
+        <figure class="ak-fig"><img src="img/g7.jpg" alt="Sprawdzenie akumulatora miernikiem" loading="lazy" width="1600" height="1066" decoding="async"></figure>
+        <h3>Sprawdzenie akumulatora</h3>
+        <p>Mierzymy napięcie i&nbsp;stan akumulatora. Powiemy wprost, czy trzeba go wymieniać.</p>
+      </article>
+      <article class="ak-feat reveal">
+        <figure class="ak-fig"><img src="img/g8.jpg" alt="Akumulator dobrany do auta" loading="lazy" width="1600" height="1066" decoding="async"></figure>
+        <h3>Dobór do auta</h3>
+        <p>Podajesz markę, model i&nbsp;rocznik. Pokazujemy akumulator, który pasuje, i&nbsp;podajemy cenę.</p>
+      </article>
+      <article class="ak-feat reveal">
+        <figure class="ak-fig"><img src="img/g5.jpg" alt="Wymiana akumulatora przed sklepem" loading="lazy" width="945" height="703" decoding="async"></figure>
+        <h3>Wymiana przed sklepem</h3>
+        <p>Kupujesz akumulator, a&nbsp;my od razu zakładamy go do auta.</p>
+      </article>
+      <article class="ak-feat reveal">
+        <figure class="ak-fig"><img src="img/g11.jpg" alt="Rozładowany akumulator podłączony kablami" loading="lazy" width="1600" height="1068" decoding="async"></figure>
+        <h3>Rozładowany akumulator</h3>
+        <p>Gdy auto nie odpala, pomagamy przy rozładowanym akumulatorze. Dowozimy też towar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="ak-sec ak-grey" data-ak-tabs>
+  <div class="wrap">
+    <div class="ak-vis-top">
+      <h2 class="ak-h2 reveal">W środku i&nbsp;na zewnątrz</h2>
+      <div class="ak-seg reveal" role="tablist" aria-label="Widok sklepu">
+        <button type="button" role="tab" aria-selected="true" aria-controls="ak-widok-1" id="ak-tab-1">W środku</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="ak-widok-2" id="ak-tab-2">Na zewnątrz</button>
+      </div>
+    </div>
+    <div class="ak-panel reveal" id="ak-widok-1" role="tabpanel" aria-labelledby="ak-tab-1">
+      <figure class="ak-fig"><img src="img/g3.jpg" alt="Regały z akumulatorami wewnątrz sklepu" loading="lazy" width="1478" height="1088" decoding="async"></figure>
+      <div class="ak-panel-card">
+        <h3>Regały pełne akumulatorów</h3>
+        <p>Na półkach stoją między innymi Varta, Fiamm, Topla, A-mega i&nbsp;Akcel, w&nbsp;różnych pojemnościach. Większość rozmiarów bierzesz od ręki.</p>
+        <a class="ak-link" href="realizacje.html">Zobacz galerię</a>
+      </div>
+    </div>
+    <div class="ak-panel" id="ak-widok-2" role="tabpanel" aria-labelledby="ak-tab-2" hidden>
+      <figure class="ak-fig"><img src="img/g6.jpg" alt="Sklep z akumulatorami od strony ulicy" loading="lazy" width="945" height="965" decoding="async"></figure>
+      <div class="ak-panel-card">
+        <h3>Parkujesz pod drzwiami</h3>
+        <p>Podjeżdżasz pod samo wejście, a&nbsp;nowy akumulator zakładamy od razu przed sklepem.</p>
+        <a class="ak-link" href="https://maps.google.com/?cid=9843290616295251528" target="_blank" rel="noopener">Pokaż na mapie</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="ak-sec">
+  <div class="wrap">
+    <h2 class="ak-h2 ak-tm-title reveal">Od telefonu do odpalonego auta</h2>
+    <div class="ak-tm">
+      <figure class="ak-fig reveal"><img src="img/g12.jpg" alt="Sprawdzanie akumulatora pod maską" loading="lazy" width="1600" height="1066" decoding="async"></figure>
+      <div class="reveal">
+        <h3>Najpierw sprawdzamy</h3>
+        <ol class="ak-steps">
+          <li><span class="ak-step-no">01</span><h4>Telefon albo wizyta</h4><p>Dzwonisz albo podjeżdżasz na Warszawską 212. Mówisz, jakie masz auto albo maszynę.</p></li>
+          <li><span class="ak-step-no">02</span><h4>Sprawdzenie</h4><p>Mierzymy stary akumulator. Jeśli jeszcze da radę, mówimy to wprost.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="ak-tm ak-tm-rev">
+      <figure class="ak-fig reveal"><img src="img/g14.jpg" alt="Nowy akumulator zamontowany pod maską" loading="lazy" width="1500" height="2000" decoding="async"></figure>
+      <div class="reveal">
+        <h3>Potem dobieramy i&nbsp;wymieniamy</h3>
+        <ol class="ak-steps">
+          <li><span class="ak-step-no">03</span><h4>Dobór</h4><p>Pokazujemy akumulator, który pasuje do auta, i&nbsp;podajemy cenę.</p></li>
+          <li><span class="ak-step-no">04</span><h4>Wymiana</h4><p>Zakładamy nowy akumulator na miejscu i&nbsp;sprawdzamy, czy auto pali.</p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="ak-sec ak-fit">
+  <div class="wrap ak-fit-grid">
+    <div class="reveal">
+      <h2 class="ak-h2">Który akumulator pasuje do Twojego auta?</h2>
+      <p>Podaj te trzy rzeczy przez telefon. Sprawdzimy, który akumulator pasuje, i&nbsp;podamy cenę.</p>
+      <div class="ak-fit-actions">
+        <a class="btn btn-light" href="tel:+48792158213">Dobierz akumulator przez telefon</a>
+      </div>
+    </div>
+    <ul class="ak-fit-list reveal">
+      <li><b>Marka</b></li>
+      <li><b>Model</b></li>
+      <li><b>Rocznik</b></li>
+    </ul>
+  </div>
+</section>
+<section class="opinie ak-sec ak-grey">
   <div class="wrap">
     <div class="head center reveal">
       <span class="eyebrow">Opinie</span>
@@ -164,16 +276,33 @@
     </div>
   </div>
 </section>
-<section class="cta">
+<section class="ak-sec">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Kontakt</span>
-      <h2>Auto nie odpala? Zadzwoń.</h2>
-      <p>Podaj markę i model auta. Sprawdzimy, który akumulator pasuje, i podamy cenę.</p>
-    </div>
-    <div class="cta-actions reveal">
-      <a href="kontakt.html" class="btn btn-light">Zadzwoń i zamów <span class="arr">→</span></a>
-      <a href="tel:+48792158213" class="btn btn-ghost btn-ghost-cta">+48 792 158 213</a>
+    <div class="ak-cross">
+      <a class="ak-cross-item reveal" href="oferta.html">
+        <figure class="ak-fig"><img src="img/g9.jpg" alt="Akumulator w komorze silnika" loading="lazy" width="1600" height="1066" decoding="async"></figure>
+        <h3>Oferta</h3>
+        <p>Akumulatory osobowe, ciężarowe, rolnicze i&nbsp;trakcyjne. Do tego sprawdzenie i&nbsp;wymiana.</p>
+        <span class="ak-link">Przejdź do oferty</span>
+      </a>
+      <a class="ak-cross-item reveal" href="realizacje.html">
+        <figure class="ak-fig"><img src="img/g4.jpg" alt="Nowy akumulator w aucie klienta" loading="lazy" width="945" height="1260" decoding="async"></figure>
+        <h3>Galeria</h3>
+        <p>Zdjęcia sklepu, półek i&nbsp;akumulatorów założonych w&nbsp;autach klientów.</p>
+        <span class="ak-link">Zobacz zdjęcia</span>
+      </a>
+      <div class="ak-contact reveal">
+        <h3>Kontakt</h3>
+        <dl>
+          <div><dt>Telefon</dt><dd><a href="tel:+48792158213">+48 792 158 213</a></dd></div>
+          <div><dt>Adres</dt><dd>Warszawska 212, 26-600 Radom</dd></div>
+          <div><dt>Godziny</dt><dd>Pn-sob 6:00-23:00, niedziela 6:00-17:00</dd></div>
+        </dl>
+        <div class="ak-contact-actions">
+          <a class="btn btn-accent" href="tel:+48792158213">Zadzwoń do sklepu</a>
+          <a class="btn btn-ghost" href="kontakt.html">Dane kontaktowe i&nbsp;mapa</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -213,6 +342,7 @@
 <div class="sticky-call"><a class="sc-call" href="tel:+48792158213"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> Zadzwoń</a><a class="sc-quote" href="kontakt.html">Zadzwoń i zamów</a></div>
 <div class="demo-wazne" data-do="2026-12-01" data-cykl="3" hidden><svg class="dw-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2V12l3.3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="dw-txt"></span></div>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=20261209"></script>
+<script src="assets/model.js?v=20261209"></script>
 </body>
 </html>

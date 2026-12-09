@@ -1843,7 +1843,7 @@ footer{view-transition-name:mt-foot}
 :root{--muted:#5F6976;}
 
 /* === akcent-tekst: --accent zostaje żywy (#E8A317, 2.00:1 na #F4F6F8), litera na jasnym tle bierze #845907 === */
-:root{--accent-text:#845907;}
+:root{--accent-text:#B01225;}
 .btn-accent{color:#14171c}
 .nav .nav-links a.btn-accent{color:#14171c}
 .btn-accent[data-accent-d],.cta-d .btn-accent{color:#14171c}
@@ -1852,7 +1852,7 @@ footer{view-transition-name:mt-foot}
    Blokada powtórzeń (13.08.2026): ten sam odcień nie idzie do kolejnych
    klientów pod rząd. Wybór zapisany w palety-uzyte.json, więc przebudowa
    tego dema odtworzy DOKŁADNIE ten kolor. */
-:root{--accent:#A85563;--accent-d:#91404F;--accent-soft:rgba(168,85,99,.10);--gold:#A85563;}
+:root{--accent:#C4162A;--accent-d:#9C0F20;--accent-soft:rgba(196,22,42,.14);--gold:#C4162A;}
 .btn-accent{color:#fff}
 .nav .nav-links a.btn-accent{color:#fff}
 .btn-accent[data-accent-d],.cta-d .btn-accent{color:#fff}
